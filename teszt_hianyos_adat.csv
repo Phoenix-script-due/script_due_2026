@@ -1,0 +1,7 @@
+employee_id;full_name;username;email;department;role;status
+E007;Varga Dóra;VargaD;vargadora@example.com;HR Osztály;User;active
+E007;Varga Dóra;VargaD;vargadora@example.com;HR Osztály;User;active
+E008;Molnár Bence;MolnarB;EMAIL;IT Osztály;User;active
+;Horváth Lili;HorvathL;horvathlili@example.com;HR Osztály;User;active
+E009;Balogh Ádám;BaloghA;baloghadam@example.com;IT Osztály;User;pending
+E010;Papp Zsófia;KocsisG;pappzsofia@example.com;IT Osztály;User;active

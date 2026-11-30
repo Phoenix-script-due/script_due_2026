@@ -1,0 +1,7 @@
+employee_id;full_name;username;email;department;role;status
+E001;Kovács János;KovacsJ;kovacsjanos@example.com;IT Osztály;System Admin;active
+E002;Nagy Anna;NagyA;nagyanna@example.com;Gazdasági Osztály;User;active
+E003;Szabó Dávid;SzaboD;szabodavid@example.com;IT Osztály;Service Desk;active
+E004;Fekete Eszter;FeketeE;feketeeszter@example.com;HR Osztály;User;inactive
+E005;Kocsis Gábor;KocsisG;kocsisgabor@example.com;Vezetõség;User;active
+E006;Lázár Jázmin;LazarJ;lazarjazmin@example.com;Gazdasági Osztály;User;active
